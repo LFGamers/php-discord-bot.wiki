@@ -30,16 +30,16 @@ This bot should reply to a names command, that will echo out all the previous na
 
 This bot should reply to an info command, with the following features:
 
-    * If passed with no arguments, should return basic information about the server: ID, Created Date, Owner, Roles (sanitize), icon, Channels, region, name, and members
-    * If passed a channel, should return channel info. Basic for now, don't think there is much info.
-    * If passed a user, should return basic user info: Name, Nickname, Id, Names, Avatar, Servers shared with the bot, Created date, Joined date (server joined), Last Seen, Last Spoke, and Roles
+* If passed with no arguments, should return basic information about the server: ID, Created Date, Owner, Roles (sanitize), icon, Channels, region, name, and members
+* If passed a channel, should return channel info. Basic for now, don't think there is much info.
+* If passed a user, should return basic user info: Name, Nickname, Id, Names, Avatar, Servers shared with the bot, Created date, Joined date (server joined), Last Seen, Last Spoke, and Roles
 
 ### Prune Command
 
 This bot should respond to a prune command, with the following features:
 
-    * If passed with nothing, kill the last 5 messages
-    * If passed with a number, kill the last n messages
-    * If passed with a user, kill the last 5 user messages
-    * If passed with a user, and a number, kill the last n user messages
-    * if passed with `all`, as the number, kill all the messages (for the user if passed)
+* If passed with nothing, kill the last 5 messages
+* If passed with a number, kill the last n messages
+* If passed with a user, kill the last 5 user messages
+* If passed with a user, and a number, kill the last n user messages
+* if passed with `all`, as the number, kill all the messages (for the user if passed)
