@@ -26,8 +26,8 @@
 
     The bot should be able to have "modules" that can be toggled per server. The following are examples of modules
 
-    * Core module: Help Command, Stats Command, Eval command, Ignore command, Module command, Prefix command, Restart command
-    * Moderation Module: Color command, Mentions command, Names command, Online command, Prune command
-    * Fun Module: Karma Command
+    * [Core module](Core-Module): Help Command, Stats Command, Eval command, Ignore command, Module command, Prefix command, Restart command
+    * [Moderation Module](Moderation-Module): Color command, Mentions command, Names command, Online command, Prune command
+    * [Fun Module](Fun-Module): Karma Command
     * LFG Module: (The main module) LFG Command or something
 
