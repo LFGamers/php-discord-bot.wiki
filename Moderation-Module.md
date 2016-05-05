@@ -6,9 +6,9 @@ It should have the following commands:
 
 The bot should reply to a color command that can do the following:
 
-    * Get the color of a role, or user
-    * Set the color of a role
-    * Create a role, for a user, if there isn't one, and give that role a color
+* Get the color of a role, or user
+* Set the color of a role
+* Create a role, for a user, if there isn't one, and give that role a color
 
 ### Invite Command
 
