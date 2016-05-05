@@ -1,0 +1,45 @@
+The moderation module contains all the moderation commands for the Looking For Gamers server. It should be disabled by default, on all servers.
+
+It should have the following commands:
+
+### Color command
+
+The bot should reply to a color command that can do the following:
+
+    * Get the color of a role, or user
+    * Set the color of a role
+    * Create a role, for a user, if there isn't one, and give that role a color
+
+### Invite Command
+
+If this bot receives an invite link, via PM, or via mention, it should reply with a message along the lines of:
+
+    `If you want this bot to join your server, please click this link:`
+
+And the link should be the bots OAuth URL.
+
+### Mention Command
+
+This bot should reply to a mentions command, that will PM the user their last 5 (configurable by user) mentions. Should include username, nickname, here, everyone, and role mentions.
+
+### Names Command
+
+This bot should reply to a names command, that will echo out all the previous names of the given user. Be careful to sanitize the names, as we don't want users with the name @everyone.
+
+### Info Command
+
+This bot should reply to an info command, with the following features:
+
+    * If passed with no arguments, should return basic information about the server: ID, Created Date, Owner, Roles (sanitize), icon, Channels, region, name, and members
+    * If passed a channel, should return channel info. Basic for now, don't think there is much info.
+    * If passed a user, should return basic user info: Name, Nickname, Id, Names, Avatar, Servers shared with the bot, Created date, Joined date (server joined), Last Seen, Last Spoke, and Roles
+
+### Prune Command
+
+This bot should respond to a prune command, with the following features:
+
+    * If passed with nothing, kill the last 5 messages
+    * If passed with a number, kill the last n messages
+    * If passed with a user, kill the last 5 user messages
+    * If passed with a user, and a number, kill the last n user messages
+    * if passed with `all`, as the number, kill all the messages (for the user if passed)
