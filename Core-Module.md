@@ -1,5 +1,3 @@
-# Core Module
-
 The core module is basically just the "core" commands of a bot. As a module, it should be required, and always on, regardless of the server.
 
 It should have the following commands:
