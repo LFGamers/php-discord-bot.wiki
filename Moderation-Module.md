@@ -43,3 +43,12 @@ This bot should respond to a prune command, with the following features:
 * If passed with a user, kill the last 5 user messages
 * If passed with a user, and a number, kill the last n user messages
 * if passed with `all`, as the number, kill all the messages (for the user if passed)
+
+
+### Poll/Vote Command
+
+The bot should be able to create a poll. Things to consider:
+
+* Private poll? If so, restricted to certain role(s). PM Poll/vote to members of that role. Don't allow sending to everyone.
+* Anonymous Poll? Should answers be tied to a user?
+* Should users be able to see the results?
