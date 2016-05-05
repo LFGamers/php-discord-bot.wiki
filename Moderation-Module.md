@@ -10,6 +10,10 @@ The bot should reply to a color command that can do the following:
 * Set the color of a role
 * Create a role, for a user, if there isn't one, and give that role a color
 
+### Stike Command
+
+The bot should reply to a strike command, that will give a strike to a given user, for the given rule. It should then post in a hidden mod channel how many strikes a user has (total, and that month). It should also PM the user with a link to the rule they violated.
+
 ### Invite Command
 
 If this bot receives an invite link, via PM, or via mention, it should reply with a message along the lines of:
