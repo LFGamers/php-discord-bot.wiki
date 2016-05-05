@@ -1,5 +1,3 @@
-# List of requirements:
-
 1. Bot should be database driven
 
     All of the features should be configurable via mysql. 
