@@ -2,6 +2,17 @@ The moderation module contains all the moderation commands for the Looking For G
 
 It should have the following commands:
 
+### Welcome Command
+
+If the `new-users` channel is available, and viewable by LFG, this command should be enabled.
+
+When a new users joins the server, the bot should PM them a welcome message, and the rules. The channel header for `new-users` should be set to say something along the lines of:
+
+    To view all the channels of this server, you must agree to the rules. After reading the rules: <link to rules>, yype "I agree to the rules" if you agree.
+
+
+Once a user types that, the user should be granted a configurable role, that has access to other channels.
+
 ### Color command
 
 The bot should reply to a color command that can do the following:
