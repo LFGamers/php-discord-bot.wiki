@@ -14,7 +14,7 @@ The bot should reply to a color command that can do the following:
 
 If this bot receives an invite link, via PM, or via mention, it should reply with a message along the lines of:
 
-    `If you want this bot to join your server, please click this link:`
+    If you want this bot to join your server, please click this link:
 
 And the link should be the bots OAuth URL.
 
