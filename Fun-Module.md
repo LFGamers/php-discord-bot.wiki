@@ -11,3 +11,7 @@ The bot should respond to several karma commands:
 * `karma @user` - Fetch the user's karma
 * `karma (top|best|worst|bottom) (\d+)?` - Fetch the top|bottom n(d=10) karma
 * `karma clear|reset` - Reset the karma graphs
+
+### Trivia Command
+
+The bot should be able to run a trivia game. 
