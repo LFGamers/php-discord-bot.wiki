@@ -1,3 +1,3 @@
-Welcome to the java-discord-bot wiki!
+Welcome to the php-discord-bot wiki!
 
 Check out the sidebar ---------------------------------------------->
